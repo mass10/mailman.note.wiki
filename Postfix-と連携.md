@@ -16,6 +16,8 @@ aliases を作成。この操作には8秒くらいかかる。
 # /usr/lib/mailman/bin/genaliases
 ```
 
+何が起きたか確認。ドキュメントでは $prefix/data/ のような位置で説明されているが、手元の環境では /etc/mailman/ が変化した。
+
 ```
 [root@xmta data]# n /etc/mailman/
 合計 32
