@@ -85,6 +85,33 @@ Postfix を reload する
 ```
 
 
+##セットアップ
+
+最初に site-wide のリストを作成する。
+
+```
+# /usr/lib/mailman/bin/newlist mailman
+```
+
+「リスト管理者のメールアドレスを入力してください」と言われるので `postmaster@example.jp` と入力してエンター。
+
+次に「mailman の初期パスワード」と言われるので `mailman` (もちろん任意)。「Enter を押して mailman の管理者にメール通知する...」と言われるのでエンター。
+
+##site-wide パスワードの設定
+
+```
+# /usr/lib/mailman/bin/mmsitepass
+```
+
+> site password (任意)
+
+```
+# /usr/lib/mailman/bin/mmsitepass -c
+```
+
+> list creator
+
+
 
 
 
