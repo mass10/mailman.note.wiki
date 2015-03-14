@@ -49,8 +49,11 @@ lrwxrwxrwx. 1 root mailman    34 2015-03-14 09:18:39.254626717 +0900 mm_cfg.py -
 /etc/mailman/aliases.db のパーミッションは 066x でなければいけません (0100640 になっています) (修正中)
 問題があります: 2
 修正するには -f オプションをつけて mailman か root の権限で実行してください
+```
 
+確認
 
+```
 [root@xmta mailman]# pwd
 /etc/mailman
 [root@xmta mailman]# n
