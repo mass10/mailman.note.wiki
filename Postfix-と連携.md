@@ -10,7 +10,7 @@ MTA を宣言する
 
 > MTA = 'Postfix'
 
-aliases を作成。このコマンドの実行には8秒くらいかかる。
+aliases を作成。この操作には8秒くらいかかる。
 
 ```
 # /usr/lib/mailman/bin/genaliases
