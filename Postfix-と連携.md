@@ -66,6 +66,24 @@ lrwxrwxrwx. 1 root    mailman    34 2015-03-14 09:18:39.254626717 +0900 mm_cfg.p
 -rw-rw----. 1 mailman mailman 12288 2015-03-14 11:40:26.058952314 +0900 aliases.db
 ```
 
+Postfix が /etc/mailman/aliases を見るように設定
+
+```
+vi /etc/postfix/main.cf
+```
+
+alias_maps を下記のように編集
+
+```
+alias_maps = hash:/etc/aliases, hash:/etc/mailman/aliases
+```
+
+Postfix を reload する
+
+```
+# postfix reload
+```
+
 
 
 
